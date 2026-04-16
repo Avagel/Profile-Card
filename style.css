@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: 14px;
+  padding: 12px;
+  color: #8f8eae;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+.name div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+div.bg {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  height: 120px;
+  background-color: #171923;
+}
+article {
+  background-color: #1e202d;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  position: relative;
+  overflow: hidden;
+  gap: 16px;
+}
+
+header.name {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+figure {
+  z-index: 1;
+}
+
+figure img {
+  width: 140px;
+  height: 140px;
+  background-color: darkblue;
+  border-radius: 100%;
+  border: 8px solid #1e202d;
+}
+
+h2 {
+  color: #f0f1f8;
+}
+article h2,
+time {
+  z-index: 1;
+}
+
+section {
+  width: 100%;
+}
+
+section header {
+  font-weight: 600;
+  color: #f0f1f8;
+  margin-bottom: 8px;
+}
+ul.hobby-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+ul.hobby-list li {
+  list-style: none;
+  border-radius: 90px;
+  padding: 8px;
+  padding-right: 16px;
+  align-items: center;
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+  background-color: #2c2b39;
+  font-size: 12px;
+}
+
+ul.dislikes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+ul.dislikes li {
+  list-style: none;
+  border-radius: 90px;
+  padding: 8px;
+  padding-right: 16px;
+  flex-shrink: 0;
+  background-color: #2c2b39;
+  font-size: 12px;
+}
+
+ul.hobby-list li div {
+  padding: 4px;
+  background-color: #5d5d74;
+  border-radius: 100%;
+}
+
+footer header {
+  color: #f0f1f8;
+}
+footer a {
+  font-size: 12px;
+}
+footer {
+  width: 100%;
+  gap: 8px;
+  margin-top: 20px;
+}
+footer section {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+@media screen and (min-width: 769px) {
+  section {
+    max-width: 80%;
+  }
+
+  body {
+    font-size: 16px;
+  }
+  article {
+    gap: 24px;
+  }
+}
